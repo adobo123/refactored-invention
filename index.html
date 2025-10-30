@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rhyme Time!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Rhyme Time!</h1>
+        <div class="word-display">
+            <p>Word to rhyme:</p>
+            <h2 id="target-word">START</h2>
+        </div>
+
+        <div class="options-container" id="options-container">
+            <button class="option-btn" data-rhyme-match="false">Option 1</button>
+            <button class="option-btn" data-rhyme-match="true">Option 2</button>
+            <button class="option-btn" data-rhyme-match="false">Option 3</button>
+        </div>
+
+        <p id="message"></p>
+        <button id="next-button" style="display: none;">Next Word</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
